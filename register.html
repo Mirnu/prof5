@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Games</title>
+    <link rel="stylesheet" href="./assets/styles/pages/register.css">
+</head>
+<body>
+    <main class="w-full">
+        <form class="register border-gradient card card__column">
+            <h1 class="card__header sm-text">Регистрация</h1>
+            <div class="card__input-container">
+                <label for="email" class="xs-text">E-mail</label>
+                <input id="email" type="email" />
+                <span class="accent-color">
+                    Неправильный формат почты
+                </span>
+                <span class="success-color">
+                    Правильный формат почты
+                </span>
+            </div>
+            <div class="card__input-container">
+                <label for="surname" class="xs-text">Фамилия</label>
+                <input id="surname" type="text" />
+                <span class="accent-color">
+                    Не меньше 3 букв
+                </span>
+            </div>
+            <div class="card__input-container">
+                <label for="name" class="xs-text">Имя</label>
+                <input id="name" type="text" />
+                <span class="accent-color">
+                    Не меньше 3 букв
+                </span>
+            </div>
+            <div class="card__input-container">
+                <label for="date" class="xs-text">Дата рождения</label>
+                <input id="date" type="date" />
+                <span class="accent-color">
+                    Неправильный формат
+                </span>
+            </div>
+            <div class="card__input-container">
+                <label for="phone" class="xs-text">Номер телефона</label>
+                <input id="phone" type="tel" />
+                <span class="accent-color">
+                    Неправильный формат
+                </span>
+            </div>
+            <div class="card__input-container">
+                <label for="password" class="xs-text">Пароль</label>
+                <input id="password" type="password" />
+                <span class="accent-color">
+                    Минимум 3 буквы
+                </span>
+            </div>
+            <div class="card__input-container">
+                <label for="password-repeat" class="xs-text">Повтор пароля</label>
+                <input id="password-repeat" type="password" />
+                <span class="accent-color">
+                    Пароли не совпадают
+                </span>
+            </div>
+            <div class="card__checkbox-container">
+                <input id="agreement" type="checkbox" />
+                <label for="agreement" class="xs-text">согласие на обработку персональных данных</label>
+            </div>
+            <div class="card__buttons-container">
+                <button class="button success-button">Регистрация</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

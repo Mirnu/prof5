@@ -1,0 +1,62 @@
+.card {
+    padding: 1rem;
+    border-radius: 0.5rem;
+    animation: appear 0.4s ease-in-out forwards;
+}
+
+@keyframes appear {
+    0% {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    25% {
+        opacity: 0.25;
+        transform: translateY(-7.5px);
+    }
+    50% {
+        opacity: 0.5;
+        transform: translateY(-5px);
+    }
+    75% {
+        opacity: 0.75;
+        transform: translateY(-2.5px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+.card__column {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.card__header {
+    width: 100%;
+    text-align: center;
+}
+
+.card__input-container {
+    display: flex;
+    gap: 0.2rem;
+    flex-direction: column;
+}
+
+.card__input-container input {
+    padding: 0.5rem;
+}
+
+.card__checkbox-container {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.card__buttons-container {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+}

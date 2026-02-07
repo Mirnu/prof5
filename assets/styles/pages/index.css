@@ -1,0 +1,14 @@
+@import '../base/vars.css';
+@import '../base/base.css';
+@import '../base/shared.css';
+
+@import '../base/components/header.css';
+@import '../base/components/footer.css';
+
+@import '../components/ui-kit/card.css';
+
+@import '../components/slider.css';
+@import '../components/genre.css';
+@import '../components/inphographics.css';
+@import '../components/games.css';
+@import '../components/partners.css';

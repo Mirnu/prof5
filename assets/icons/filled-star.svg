@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="filled-star.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="px"
+     inkscape:zoom="17.832349"
+     inkscape:cx="9.5612753"
+     inkscape:cy="17.412176"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Слой 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       sodipodi:type="star"
+       style="fill:#ffffff;fill-opacity:1;stroke:#ffffff"
+       id="path1"
+       inkscape:flatsided="false"
+       sodipodi:sides="5"
+       sodipodi:cx="31.881041"
+       sodipodi:cy="0"
+       sodipodi:r1="15.345674"
+       sodipodi:r2="7.6728358"
+       sodipodi:arg1="2.2463444"
+       sodipodi:arg2="2.8746629"
+       inkscape:rounded="0"
+       inkscape:randomized="0"
+       d="m 22.285006,11.975216 2.19493,-9.9513431 -6.953341,-7.4496991 10.142561,-0.9876314 4.936384,-8.9151034 4.073517,9.3409534 10.004195,1.9398618 -7.624989,6.7606583 1.246547,10.1140045 -8.786019,-5.1626372 z"
+       inkscape:transform-center-x="-0.022288493"
+       inkscape:transform-center-y="-1.5317919"
+       transform="matrix(1.0150578,-0.04231943,0.04327156,1.0698689,-16.345492,19.016894)" />
+  </g>
+</svg>

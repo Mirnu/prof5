@@ -1,0 +1,9 @@
+@import '../base/vars.css';
+@import '../base/base.css';
+@import '../base/shared.css';
+
+@import '../components/ui-kit/card.css';
+
+.login {
+    min-width: 340px;
+}

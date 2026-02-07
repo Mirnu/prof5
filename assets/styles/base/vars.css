@@ -1,0 +1,15 @@
+:root {
+    --text-color: #fcfcfc;
+
+    --accent: #f80f0f;
+    --success: #0afc52;
+
+    --secondary: #4d4b4b;
+
+    --bg-color: #121212;
+    --border-color: #c5c5c5;
+
+    --gradient: linear-gradient(to right, #41c4ec 0%, #5059df 100%) border-box;
+
+    --icon-filter: none;
+}

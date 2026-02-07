@@ -1,0 +1,23 @@
+.partners__container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    place-content: center;
+}
+
+.partners__container img {
+    width: 160px;
+    animation: scaling 0.7s ease-in-out infinite;
+}
+
+@media screen and (min-width: 768px) {
+    .partners__container img {
+        width: 200px;
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .partners__container img {
+        width: 230px;
+    }
+}

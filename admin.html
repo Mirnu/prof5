@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Games</title>
+    <link rel="stylesheet" href="./assets/styles/pages/admin.css">
+</head>
+<body>
+    <div class="navbar liquid">
+        <nav class="container">
+            <img id="Logo" class="icon" src="./assets/icons/Logo.svg" alt="Logo">
+            <ul>
+                <li><a class="xl-text" href="/index.html#search">Поиск</a></li>
+                <li><a class="xl-text" href="/register.html">Войти</a></li>
+                <li><a class="xl-text" href="/profile.html">Личный кабинет</a></li>
+                <li><a class="xl-text" href="/catalog.html">Каталог игр</a></li>
+            </ul>
+            <img class="icon" id="#burger" src="./assets/icons/burger.svg" alt="Burger">
+        </nav>
+    </div>
+
+    <main class="main container">
+        <form class="login border-gradient card card__column">
+            <h1 class="card__header sm-text">Добавление игры</h1>
+            <div class="card__input-container">
+                <label for="title" class="xs-text">Название игры</label>
+                <input id="title" type="text" />
+            </div>
+            <div class="card__input-container">
+                <label for="genre" class="xs-text">Жанр</label>
+                <input id="genre" type="text" />
+            </div>
+            <div class="card__input-container">
+                <label for="image" class="xs-text">Изображение</label>
+                <input id="image" type="file" />
+            </div>
+            <div class="card__input-container">
+                <label for="company" class="xs-text">Компания-разработчик</label>
+                <input id="company" type="text" />
+            </div>
+            <div class="card__input-container">
+                <label for="description" class="xs-text">Описание</label>
+                <input id="description" type="text" />
+            </div>
+            <div class="card__input-container">
+                <label for="cost" class="xs-text">Стоимость</label>
+                <input id="cost" type="number" />
+            </div>
+            <div class="card__buttons-container">
+                <button class="button success-button">Добавить</button>
+            </div>
+        </form>
+    </main>
+
+    <div class="footer__container block">
+        <footer class="container">
+            <div class="footer__texts">
+                <ul>
+                    <li><a class="xl-text" href="tel:+78009995599">8-800-999-55-99</a></li>
+                    <li><a class="xl-text" href="mailto:best@games.ru">best@games.ru</a></li>
+                    <li><a class="xl-text" href="/">Клиентам</a></li>
+                    <li><a class="xl-text" href="/#partners">Партнерам</a></li>
+                    <li><a class="xl-text" href="/#aboutus">О нас</a></li>
+                    <li></li>
+                </ul>
+            </div>
+            <div class="footer__buttons">
+                <a class="button border-gradient xl-text" href="/">Главная</a>
+                <a class="button border-gradient xl-text" href="/register.html">Регистрация</a>
+                <a class="button border-gradient xl-text" href="/login.html">Авторизация</a>
+                <a class="button border-gradient xl-text" href="/profile.html">Личный кабинет</a>
+                <a class="button border-gradient xl-text" href="/index.html#search">Поиск</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

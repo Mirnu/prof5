@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="discount.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="px"
+     inkscape:zoom="12.609375"
+     inkscape:cx="25.179678"
+     inkscape:cy="21.452292"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Слой 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g3"
+       transform="matrix(1.078959,0,0,1.0711823,-0.75150118,-1.4688418)">
+      <path
+         style="fill:#ffffff;fill-opacity:0;stroke:#ffffff"
+         d="M 1.8240397,30.294919 29.263941,2.0619579"
+         id="path1" />
+      <ellipse
+         style="fill:#ffffff;fill-opacity:0;stroke:#ffffff"
+         id="path2"
+         cx="8.525403"
+         cy="9.2788105"
+         rx="4.5600991"
+         ry="4.5997519" />
+      <ellipse
+         style="fill:#ffffff;fill-opacity:0;stroke:#ffffff"
+         id="path3"
+         cx="24.862453"
+         cy="23.553902"
+         rx="4.0049567"
+         ry="3.8859975" />
+    </g>
+  </g>
+</svg>

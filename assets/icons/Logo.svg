@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="Logo.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="px"
+     inkscape:zoom="8.9161746"
+     inkscape:cx="30.562434"
+     inkscape:cy="11.944584"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Слой 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="fill:#ffffff;fill-opacity:0;stroke:#ffffff;stroke-opacity:1"
+       d="m 6.5611098,1.1776351 -5.271319,7.1779662 2.5795816,10.2622487 -1.3458686,8.299523 5.7760197,3.476828 6.5050315,-1.121557 4.374074,1.626258 5.832097,-0.560779 4.598385,-2.579582 -2.187037,-3.476827 -0.841168,-2.916049 -3.981528,0.729012 -2.635659,2.63566 -3.532906,-3.869373 0.672935,-5.271319 -0.392545,-6.6171872 4.990929,0.392545 1.906648,3.3646712 4.430151,-1.177635 -1.009402,-5.49563 -3.92545,-3.8132946 -5.215241,-0.2803893 -3.869373,1.1215573 -1.906647,2.2431144 1.738414,8.5238352 -1.57018,6.897577 2.523503,4.093684 0.05608,4.458189 -0.02804,-4.402112 -2.551542,-4.261917 1.57018,-6.701304 -1.738414,-8.66403 z"
+       id="path1" />
+    <path
+       style="fill:#ffffff;fill-opacity:0;stroke:#ffffff;stroke-opacity:1"
+       d="m 4.7980173,8.88228 v 0 L 6.8203222,15.742255 10.230483,13.71995 7.8909542,7.3358116 Z"
+       id="path2" />
+    <path
+       style="fill:#ffffff;fill-opacity:0;stroke:#ffffff;stroke-opacity:1"
+       d="M 5.511772,25.576209 8.5254027,27.836432 11.776952,25.734821 9.1201982,22.2057 Z"
+       id="path3" />
+  </g>
+</svg>

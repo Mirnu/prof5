@@ -1,0 +1,45 @@
+.game__container {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1rem;
+}
+
+.game__card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border: 1px solid transparent;
+}
+
+.game__card img {
+    width: 100%;
+}
+
+.game__card-text {
+    display: flex;
+    font-family: 'Roboto', sans-serif;
+    justify-content: space-between;
+    align-items: end;
+    gap: 1rem;
+}
+
+.game__card-stars {
+    display: flex;
+    align-items: center;
+}
+
+.game__card-stars img {
+    width: 1rem;
+}
+
+@media screen and (min-width: 768px) {
+    .game__container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .game__container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

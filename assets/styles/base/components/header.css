@@ -1,0 +1,67 @@
+.navbar {
+    padding: 0.8rem 0;
+    position: fixed;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+nav {
+    padding: 0 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+}
+
+nav ul {
+    display: none;
+    gap: 1rem;
+    align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+    nav ul {
+        display: flex;
+    }
+
+    #burger {
+        display: none;
+    }
+}
+
+.main {
+    margin-top: 200px;
+}
+
+#Logo {
+    animation: bright infinite 3s ease-in-out;
+}
+
+@keyframes bright {
+    0% {
+        filter: brightness(1);
+        transform: translateY(0px);
+        opacity: 1;
+    }
+    25% {
+        filter: brightness(1.02);
+        transform: translateY(0.2px);
+        opacity: 0.9;
+    }
+    50% {
+        filter: brightness(1.04);
+        transform: translateY(0.4px);
+        opacity: 0.8;
+    }
+    75% {
+        filter: brightness(1.02);
+        transform: translateY(0.2px);
+        opacity: 0.9;
+    }
+    100% {
+        filter: brightness(1);
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}

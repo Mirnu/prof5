@@ -1,0 +1,32 @@
+.inphographics {
+    display: grid;
+    place-items: center center;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1rem;
+    width: 100%;
+}
+
+.inphographics__item {
+    width: min(100%, 400px);
+    aspect-ratio: 1/1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.inphographics__item-icon {
+    width: 160px;
+}
+
+@media screen and (min-width: 768px) {
+    .inphographics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .inphographics {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

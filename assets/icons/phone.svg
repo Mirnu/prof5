@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="phone.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="px"
+     inkscape:zoom="17.832349"
+     inkscape:cx="5.9722922"
+     inkscape:cy="17.860799"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Слой 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="fill:#ffffff;fill-opacity:0;stroke:#ffffff;stroke-width:1.01533"
+       d="M 20.93198,3.8867835 17.644261,0.59827493 c 0,0 -6.273382,3.11024377 -8.4031036,4.84249037 C 7.1495167,7.1420366 0.52545206,9.7203117 8.1212153,21.959283 15.716978,34.198254 22.292415,31.052724 22.292415,31.052724 l 6.802175,-5.204423 -2.947608,-4.632507 -4.874893,3.94621 c 0,0 -3.982384,-1.548093 -6.972231,-5.318805 C 11.125509,15.839798 7.4409976,14.295628 14.810021,8.7480571 22.179045,3.2004861 20.93198,3.8867835 20.93198,3.8867835 Z"
+       id="path1"
+       sodipodi:nodetypes="ccssccccssc" />
+  </g>
+</svg>
